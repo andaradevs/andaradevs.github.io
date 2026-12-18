@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+html_content = """<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -159,7 +159,7 @@
     <div class="header">
       <div class="title-group">
         <h1 id="app-title">Sabermetrics Pro Baseball</h1>
-        <p id="last-updated">Last Updated: November 22, 2026</p>
+        <p id="last-updated">Last Updated: December 18, 2026</p>
       </div>
 
       <div class="lang-switcher">
@@ -190,7 +190,7 @@
 
     const data = {
       es: {
-        lastUpdated: "Última actualización: 22 de noviembre de 2026",
+        lastUpdated: "Última actualización: 18 de diciembre de 2026",
         rights: "Todos los derechos reservados.",
         tabs: { privacy: "Política de Privacidad", terms: "Términos de Servicio" },
         privacy: [
@@ -200,13 +200,14 @@
           },
           {
             title: "2. Información que Recopilamos",
-            content: "Minimizamos la recopilación de datos personales. Recopilamos: (a) datos de uso no personal y diagnósticos técnicos anónimos para mejorar la estabilidad de la Aplicación; (b) historial, preferencias y parámetros de simulaciones, almacenados de forma local en su dispositivo mediante AsyncStorage (no se transmiten a servidores propios); (c) identificadores de publicidad del dispositivo gestionados por nuestros socios publicitarios; y (d) información de compras y estado de acceso/desbloqueo gestionada a través de RevenueCat y la tienda de aplicaciones correspondiente (no almacenamos números de tarjeta de crédito ni datos bancarios completos)."
+            content: "Minimizamos la recopilación de datos personales. Recopilamos: (a) datos de uso no personal y diagnósticos técnicos anónimos para mejorar la estabilidad de la Aplicación; (b) historial, preferencias y parámetros de simulaciones, almacenados de forma local en su dispositivo mediante AsyncStorage (no se transmiten a servidores propios); (c) identificadores de publicidad del dispositivo y señales de consentimiento gestionados por nuestros socios publicitarios; y (d) información de compras y estado de acceso/desbloqueo gestionada a través de RevenueCat y la tienda de aplicaciones correspondiente (no almacenamos números de tarjeta de crédito ni datos bancarios completos)."
           },
           {
-            title: "3. Publicidad, Banners, Anuncios Recompensados y Compras",
-            content: "Para mantener la Aplicación accesible, integramos servicios de publicidad de terceros (como Google AdMob) que muestran anuncios tipo banner y anuncios recompensados opcionales. Usted puede elegir visualizar anuncios recompensados de forma voluntaria para desbloquear funciones adicionales, como ejecuciones de simulaciones avanzadas o consultas detalladas de estadísticas de jugadores. Asimismo, utilizamos RevenueCat para administrar compras integradas o desbloqueos de funciones y validar el estado de acceso del usuario. Estos proveedores pueden recopilar y utilizar identificadores de dispositivo/publicidad (como el ID de publicidad de Android o AAID), dirección IP aproximada, registros de transacciones y datos de interacción para mostrar publicidad, prevenir el fraude y gestionar funciones habilitadas. Puede gestionar sus preferencias de consentimiento o restablecer su ID de publicidad desde los ajustes de su dispositivo.",
+            title: "3. Publicidad, Consentimiento (UMP), Banners, Anuncios Recompensados y Compras",
+            content: "Para mantener la Aplicación accesible, integramos servicios de publicidad de terceros (como Google AdMob) que muestran anuncios tipo banner y anuncios recompensados opcionales. Cuando corresponda, utilizamos la plataforma de gestión de consentimiento de Google (UMP / IAB TCF) para solicitar, registrar y respetar las preferencias de privacidad del usuario.\\n• Anuncios recompensados: Puede optar voluntariamente por verlos para desbloquear simulaciones avanzadas o consultas detalladas.\\n• Compras y desbloqueos: RevenueCat valida el estado de acceso y compras en la tienda oficial.\\n• Datos tratados por socios: Identificadores de publicidad (como AAID), dirección IP aproximada, registros de transacciones y métricas de interacción para entrega de anuncios, prevención de fraude y medición.\\n• Controles: Puede revisar o cambiar sus opciones de privacidad desde la sección de privacidad/consentimiento de la Aplicación (si está habilitada) o restablecer su ID de publicidad en los ajustes del dispositivo.",
             links: [
               { text: "Política de Privacidad de Google AdMob", url: "https://policies.google.com/privacy" },
+              { text: "Cómo usa Google los datos de socios", url: "https://policies.google.com/technologies/partner-sites" },
               { text: "Política de Privacidad de RevenueCat", url: "https://www.revenuecat.com/privacy" },
               { text: "Términos de RevenueCat", url: "https://www.revenuecat.com/terms" }
             ]
@@ -216,8 +217,8 @@
             content: "Utilizamos la información recopilada para operar y optimizar el motor de simulación, habilitar el desbloqueo de consultas y simulaciones mediante anuncios recompensados o compras, personalizar la interfaz (idioma y tema visual), analizar métricas agregadas de rendimiento y proteger la seguridad e integridad de la Aplicación frente a usos indebidos."
           },
           {
-            title: "5. Compartir su Información",
-            content: "No vendemos ni alquilamos su información personal a terceros. Solo compartimos datos técnicos y transaccionales estrictamente necesarios con proveedores de servicios esenciales (como redes de publicidad y servicios de gestión de compras) que están obligados a proteger la información bajo sus respectivas políticas de privacidad y normativas vigentes, o cuando sea requerido por ley.",
+            title: "5. Compartir su Información y Normativas de EE. UU.",
+            content: "No vendemos ni alquilamos su información personal a cambio de dinero. Solo compartimos datos técnicos y transaccionales estrictamente necesarios con proveedores esenciales (redes publicitarias y gestión de compras) sujetos a sus políticas y a la ley. En el marco de normativas estatales de EE. UU. (como CCPA/CPRA), el uso de identificadores para publicidad personalizada o medición puede considerarse 'venta' o 'uso compartido'; puede limitar o rechazar dichas preferencias mediante los controles de consentimiento aplicables o la configuración del dispositivo.",
             links: [
               { text: "Google / AdMob", url: "https://policies.google.com/privacy" },
               { text: "RevenueCat", url: "https://www.revenuecat.com/privacy" }
@@ -237,7 +238,7 @@
           },
           {
             title: "9. Sus Derechos",
-            content: "Dependiendo de su jurisdicción (incluyendo normativas como GDPR o CCPA), usted tiene derecho a acceder, rectificar o solicitar la eliminación de sus datos personales, así como a revocar su consentimiento para publicidad personalizada en cualquier momento."
+            content: "Dependiendo de su jurisdicción (incluyendo RGPD/GDPR en el EEE, Reino Unido y Suiza, o leyes estatales en EE. UU.), usted tiene derecho a acceder, rectificar, limitar o solicitar la eliminación de sus datos personales, así como a retirar o modificar su consentimiento para publicidad personalizada en cualquier momento."
           },
           {
             title: "10. Cambios a esta Política de Privacidad",
@@ -259,9 +260,10 @@
           },
           {
             title: "3. Uso de la Aplicación, Publicidad y Compras Integradas",
-            content: "La Aplicación se proporciona únicamente para su uso personal y no comercial. Usted comprende y acepta que la Aplicación se financia mediante publicidad integrada y, cuando aplique, compras dentro de la aplicación gestionadas a través de la tienda oficial y RevenueCat:\n• Anuncios Banner: Se muestran de forma continua o periódica en determinadas pantallas de la interfaz.\n• Anuncios Recompensados: Usted puede optar voluntariamente por visualizar anuncios de video recompensados para acceder o desbloquear funciones específicas, tales como la ejecución de simulaciones probabilísticas o la consulta de estadísticas detalladas de jugadores.\n• Gestión de Compras y Reembolsos (RevenueCat): Las compras o desbloqueos integrados se procesan mediante el sistema de facturación de la tienda oficial y se validan a través de RevenueCat. Las solicitudes de reembolso, cancelación o gestión de compras se rigen por las políticas de la tienda correspondiente. El acceso desbloqueado mediante un anuncio recompensado es temporal, no transferible y carece de valor monetario.",
+            content: "La Aplicación se proporciona únicamente para su uso personal y no comercial. Usted comprende y acepta que la Aplicación se financia mediante publicidad integrada (sujeta a los flujos de consentimiento aplicables, como UMP) y, cuando aplique, compras dentro de la aplicación gestionadas a través de la tienda oficial y RevenueCat:\\n• Anuncios Banner: Se muestran de forma continua o periódica en determinadas pantallas de la interfaz.\\n• Anuncios Recompensados: Usted puede optar voluntariamente por visualizar anuncios de video recompensados para acceder o desbloquear funciones específicas, tales como la ejecución de simulaciones probabilísticas o la consulta de estadísticas detalladas de jugadores.\\n• Gestión de Compras y Reembolsos (RevenueCat): Las compras o desbloqueos integrados se procesan mediante el sistema de facturación de la tienda oficial y se validan a través de RevenueCat. Las solicitudes de reembolso, cancelación o gestión de compras se rigen por las políticas de la tienda correspondiente. El acceso desbloqueado mediante un anuncio recompensado es temporal, no transferible y carece de valor monetario.",
             links: [
               { text: "Política de Privacidad de Google AdMob", url: "https://policies.google.com/privacy" },
+              { text: "Cómo usa Google los datos de socios", url: "https://policies.google.com/technologies/partner-sites" },
               { text: "Términos de RevenueCat", url: "https://www.revenuecat.com/terms" },
               { text: "Política de Privacidad de RevenueCat", url: "https://www.revenuecat.com/privacy" }
             ]
@@ -310,7 +312,7 @@
         ]
       },
       en: {
-        lastUpdated: "Last Updated: November 22, 2026",
+        lastUpdated: "Last Updated: December 18, 2026",
         rights: "All rights reserved.",
         tabs: { privacy: "Privacy Policy", terms: "Terms of Service" },
         privacy: [
@@ -320,13 +322,14 @@
           },
           {
             title: "2. Information We Collect",
-            content: "We minimize personal data collection. We collect: (a) non-personal usage data and anonymous technical diagnostics to improve Application stability; (b) simulation history, preferences, and parameters, stored locally on your device via AsyncStorage (not transmitted to our own servers); (c) device advertising identifiers managed by our advertising partners; and (d) purchase and entitlement/unlock status information managed through RevenueCat and the corresponding app store (we do not store credit card numbers or full banking details)."
+            content: "We minimize personal data collection. We collect: (a) non-personal usage data and anonymous technical diagnostics to improve Application stability; (b) simulation history, preferences, and parameters, stored locally on your device via AsyncStorage (not transmitted to our own servers); (c) device advertising identifiers and consent signals managed by our advertising partners; and (d) purchase and entitlement/unlock status information managed through RevenueCat and the corresponding app store (we do not store credit card numbers or full banking details)."
           },
           {
-            title: "3. Advertising, Banners, Rewarded Ads & Purchases",
-            content: "To keep the Application accessible, we integrate third-party advertising services (such as Google AdMob) that display banner ads and optional rewarded ads. You may voluntarily choose to watch rewarded video ads to unlock additional features, such as running advanced simulations or viewing detailed player statistics queries. We also use RevenueCat to manage in-app purchases or feature unlocks and validate user entitlement status. These providers may collect and use device/advertising identifiers (such as the Android Advertising ID or AAID), approximate IP address, transaction records, and interaction data to serve ads, prevent fraud, and manage enabled features. You can manage your consent preferences or reset your advertising ID in your device settings.",
+            title: "3. Advertising, Consent (UMP), Banners, Rewarded Ads & Purchases",
+            content: "To keep the Application accessible, we integrate third-party advertising services (such as Google AdMob) that display banner ads and optional rewarded ads. Where applicable, we use Google's User Messaging Platform (UMP / IAB TCF) to request, store, and honor user privacy choices.\\n• Rewarded ads: You may voluntarily watch them to unlock advanced simulations or detailed queries.\\n• Purchases & unlocks: RevenueCat validates entitlement and purchase status through the official app store.\\n• Partner data: Advertising IDs (such as AAID), approximate IP address, transaction records, and interaction metrics for ad delivery, fraud prevention, and measurement.\\n• Controls: Review or update consent preferences in the Application's privacy/consent controls (if enabled) or reset your advertising ID in device settings.",
             links: [
               { text: "Google AdMob Privacy Policy", url: "https://policies.google.com/privacy" },
+              { text: "How Google uses partner data", url: "https://policies.google.com/technologies/partner-sites" },
               { text: "RevenueCat Privacy Policy", url: "https://www.revenuecat.com/privacy" },
               { text: "RevenueCat Terms", url: "https://www.revenuecat.com/terms" }
             ]
@@ -336,8 +339,8 @@
             content: "We use the collected information to operate and optimize the simulation engine, enable unlocking of queries and simulations via rewarded ads or purchases, personalize the interface (language and visual theme), analyze aggregated performance metrics, and protect the security and integrity of the Application against misuse."
           },
           {
-            title: "5. Sharing Your Information",
-            content: "We do not sell or rent your personal information to third parties. We only share strictly necessary technical and transactional data with essential service providers (such as ad networks and purchase management services) who are obligated to protect the information under their respective privacy policies and applicable laws, or when required by law.",
+            title: "5. Sharing Your Information & U.S. Privacy Laws",
+            content: "We do not sell or rent your personal information for money. We only share strictly necessary technical and transactional data with essential service providers (ad networks and purchase management) bound by their privacy policies and applicable law. Under U.S. state privacy laws (such as CCPA/CPRA), certain ad-tech identifier processing or measurement may be considered a 'sale' or 'sharing'; you can opt out or manage preferences using applicable consent controls or device settings.",
             links: [
               { text: "Google / AdMob", url: "https://policies.google.com/privacy" },
               { text: "RevenueCat", url: "https://www.revenuecat.com/privacy" }
@@ -357,7 +360,7 @@
           },
           {
             title: "9. Your Rights",
-            content: "Depending on your jurisdiction (including regulations such as GDPR or CCPA), you have the right to access, rectify, or request deletion of your personal data, as well as withdraw your consent for personalized advertising at any time."
+            content: "Depending on your jurisdiction (including GDPR in the EEA, UK, and Switzerland, or U.S. state laws), you have the right to access, rectify, restrict, or request deletion of your personal data, as well as withdraw or change your consent for personalized advertising at any time."
           },
           {
             title: "10. Changes to This Privacy Policy",
@@ -379,9 +382,10 @@
           },
           {
             title: "3. Use of the Application, Advertising & In-App Purchases",
-            content: "The Application is provided solely for your personal, non-commercial use. You understand and agree that the Application is supported through integrated advertising and, where applicable, in-app purchases managed through the official app store and RevenueCat:\n• Banner Ads: Displayed continuously or periodically on certain screens within the interface.\n• Rewarded Ads: You may voluntarily choose to watch rewarded video ads to access or unlock specific features, such as running probabilistic simulations or querying detailed player statistics.\n• Purchase & Refund Management (RevenueCat): In-app purchases or feature unlocks are processed through the official app store's billing system and validated via RevenueCat. Refund requests, cancellations, or purchase management are governed by the policies of the respective store. Access unlocked via a rewarded ad is temporary, non-transferable, and holds no monetary value.",
+            content: "The Application is provided solely for your personal, non-commercial use. You understand and agree that the Application is supported through integrated advertising (subject to applicable consent flows, such as UMP) and, where applicable, in-app purchases managed through the official app store and RevenueCat:\\n• Banner Ads: Displayed continuously or periodically on certain screens within the interface.\\n• Rewarded Ads: You may voluntarily choose to watch rewarded video ads to access or unlock specific features, such as running probabilistic simulations or querying detailed player statistics.\\n• Purchase & Refund Management (RevenueCat): In-app purchases or feature unlocks are processed through the official app store's billing system and validated via RevenueCat. Refund requests, cancellations, or purchase management are governed by the policies of the respective store. Access unlocked via a rewarded ad is temporary, non-transferable, and holds no monetary value.",
             links: [
               { text: "Google AdMob Privacy Policy", url: "https://policies.google.com/privacy" },
+              { text: "How Google uses partner data", url: "https://policies.google.com/technologies/partner-sites" },
               { text: "RevenueCat Terms", url: "https://www.revenuecat.com/terms" },
               { text: "RevenueCat Privacy Policy", url: "https://www.revenuecat.com/privacy" }
             ]
@@ -477,3 +481,11 @@
   </script>
 </body>
 </html>
+"""
+
+with open("privacity-v2.html", "w", encoding="utf-8") as f:
+    f.write(html_content)
+
+print("Saved privacy-v2.html successfully.")
+
+
